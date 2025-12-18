@@ -56,4 +56,26 @@ Les planètes possèdent une identité visuelle propre, influençant le design d
 
 --- 
 
-## Déroulement typique d'un joueur:
+| Rareté | Étoiles | Nom du dinosaure |
+|------|--------|------------------|
+| Commun | ⭐ | Compsognathus |
+| Commun | ⭐ | Dilophosaurus |
+| Commun | ⭐ | Gallimimus |
+| Commun | ⭐ | Pachycephalosaurus |
+| Commun | ⭐ | Parasaurolophus |
+| Commun | ⭐ | Stegosaurus |
+| Peu commun | ⭐⭐ | Ankylosaurus |
+| Peu commun | ⭐⭐ | Baryonyx |
+| Peu commun | ⭐⭐ | Corythosaurus |
+| Peu commun | ⭐⭐ | Iguanodon |
+| Peu commun | ⭐⭐ | Sinoceratops |
+| Rare | ⭐⭐⭐ | Allosaurus |
+| Rare | ⭐⭐⭐ | Carnotaurus |
+| Rare | ⭐⭐⭐ | Suchomimus |
+| Rare | ⭐⭐⭐ | Triceratops |
+| Épique | ⭐⭐⭐⭐ | Spinosaurus |
+| Épique | ⭐⭐⭐⭐ | Giganotosaurus |
+| Épique | ⭐⭐⭐⭐ | Therizinosaurus |
+| Légendaire | ⭐⭐⭐⭐⭐ | Tyrannosaurus Rex |
+| Légendaire | ⭐⭐⭐⭐⭐ | Velociraptor |
+
